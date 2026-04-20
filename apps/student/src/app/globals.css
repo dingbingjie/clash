@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #eef7ff;
+  --color-brand-100: #d9ecff;
+  --color-brand-200: #bcdfff;
+  --color-brand-300: #8eccff;
+  --color-brand-400: #58afff;
+  --color-brand-500: #2f8eff;
+  --color-brand-600: #1d70f5;
+  --color-brand-700: #1859dc;
+  --color-warm-50: #fff7ed;
+  --color-warm-100: #ffeacc;
+  --color-warm-500: #f59e0b;
+  --color-warm-600: #d97706;
+  --color-leaf-50: #ecfdf5;
+  --color-leaf-100: #d1fae5;
+  --color-leaf-500: #10b981;
+  --color-leaf-600: #059669;
+  --color-ink-50: #f7f8fa;
+  --color-ink-100: #eceef2;
+  --color-ink-200: #d8dce4;
+  --color-ink-300: #b7becb;
+  --color-ink-400: #8a93a4;
+  --color-ink-500: #5f6878;
+  --color-ink-600: #424a59;
+  --color-ink-700: #2d3340;
+  --color-ink-800: #1d2230;
+  --color-ink-900: #0f1320;
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background: linear-gradient(180deg, #fff7ed 0%, #eef7ff 50%, #ffffff 100%);
+  color: var(--color-ink-800);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@utility safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@utility kid-card {
+  @apply rounded-3xl border border-white bg-white shadow-[0_8px_24px_-10px_rgba(15,19,32,0.12)];
+}
+
+@utility kid-btn {
+  @apply rounded-2xl px-5 py-3.5 text-base font-semibold transition-transform active:scale-[0.97];
+}

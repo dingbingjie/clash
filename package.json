@@ -1,0 +1,24 @@
+{
+  "name": "yueyu",
+  "version": "2.0.0",
+  "private": true,
+  "description": "「悦语」困境青少年 AI 学习陪伴平台 monorepo（apps/web 公开站+后台 · apps/student 学生端 · packages/* 适配器）",
+  "engines": {
+    "node": ">=20.10.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "dev:web": "pnpm --filter @yueyu/web dev",
+    "dev:student": "pnpm --filter @yueyu/student dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "clean": "turbo run clean && rm -rf node_modules"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.3"
+  }
+}
